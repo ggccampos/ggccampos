@@ -16,4 +16,4 @@ Desenvolvedor iniciante focoando em desenvolver aplicações Web no Front-end Re
 Neste momento, estou trabalhando no desenvolvimento de um jogo da memória para dominar os fundamentos do HTML, CSS e JavaScript puro sem depender de nenhuma framework. Conheça o projeto: [Memory 🧠]()
 
 ### 📬 Contato
-~[LinkedIn](https://www.linkedin.com/in/gabriel-campos-59a47622a/)
+- [LinkedIn](https://www.linkedin.com/in/gabriel-campos-59a47622a/)
